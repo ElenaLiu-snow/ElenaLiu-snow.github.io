@@ -2,18 +2,18 @@ const DETAILS = {
 
 liminal: `
 <h2>Liminal — 荣格投射式塔罗自我观察应用</h2>
-<p class="d-sub">独立 AI 原生心理反思 Web 产品 · 从 0 到 1 负责产品定义、Prompt 架构与评测迭代、3D 交互设计及全栈云端上线</p>
-<div class="d-meta"><span>AI 产品设计</span><span>Question-Blind 架构</span><span>Prompt Eval</span><span>React / Three.js / WebGL</span><span>FastAPI</span><span>DeepSeek</span><span>Supabase EU</span><span>中英双语</span></div>
-<p style="margin:12px 0;padding:12px 16px;background:var(--tag-bg);border-radius:8px;font-size:14px">🌐 在线体验：<a href="https://liminal-chi-six.vercel.app" target="_blank" style="color:var(--accent);font-weight:600">liminal-chi-six.vercel.app</a><br><span style="font-size:12px;color:var(--muted)">免费免注册即可完成完整双阶段阅读 · 首页右上角「精选案例」支持 30 秒速览 3 组真实匿名完整解读（含中/英文案例）</span></p>
-<img class="d-img" src="screenshots/liminal-cover.jpg" alt="Liminal 3D 首页：先看见你如何观看">
+<p class="d-sub">独立 AI 原生心理反思 Web 产品 · 独立负责产品机制定义、心理学知识库审计、16 轮 Prompt 迭代与冷启动上线</p>
+<div class="d-meta"><span>AI 产品设计</span><span>塔罗 × 荣格心理学</span><span>Question-Blind 架构</span><span>Prompt Lock 迭代</span><span>3D 交互</span><span>中英双语 · 已上线</span></div>
+<p style="margin:12px 0;padding:12px 16px;background:var(--tag-bg);border-radius:8px;font-size:14px">🌐 在线体验：<a href="https://liminal-chi-six.vercel.app" target="_blank" style="color:var(--accent);font-weight:600">liminal-chi-six.vercel.app</a><br><span style="font-size:12px;color:var(--muted)">免费免注册即可完成完整双阶段阅读 · 首页「精选案例」支持 30 秒速览 3 组真实匿名完整解读（含中/英文案例）</span></p>
+<img class="d-img" src="screenshots/liminal-cover.jpg" alt="Liminal 3D 首页：先看见你如何观看" style="max-width:560px;width:100%;display:block;margin:14px auto;border-radius:10px">
 
 <div class="d-toc"><div class="toc-title">Índice / 目录</div>
 <a href="#" onclick="document.getElementById('lim-why').scrollIntoView()">1. 痛点与产品洞察</a>
 <a href="#" onclick="document.getElementById('lim-compare').scrollIntoView()">2. 范式对比</a>
 <a href="#" onclick="document.getElementById('lim-arch').scrollIntoView()">3. 核心机制：Question-Blind 双阶段投射架构</a>
-<a href="#" onclick="document.getElementById('lim-case').scrollIntoView()">4. 真实解读样本节选（案例 02 · 逆位星牌）</a>
-<a href="#" onclick="document.getElementById('lim-eval').scrollIntoView()">5. AI 质量打磨与评测护城河</a>
-<a href="#" onclick="document.getElementById('lim-stack').scrollIntoView()">6. 3D 交互体验与全栈工程闭环</a></div>
+<a href="#" onclick="document.getElementById('lim-case').scrollIntoView()">4. 真实解读完整样本（案例 02 · 逆位星牌）</a>
+<a href="#" onclick="document.getElementById('lim-eval').scrollIntoView()">5. 心理学知识库底座与 16 轮 Prompt Lock 迭代</a>
+<a href="#" onclick="document.getElementById('lim-data').scrollIntoView()">6. 3D 体验与上线首日反馈数据</a></div>
 
 <div class="d-section" id="lim-why">
   <h3>1. 痛点与产品洞察</h3>
@@ -29,56 +29,79 @@ liminal: `
   <h3>2. 范式对比</h3>
   <table style="width:100%;border-collapse:collapse;margin:0 0 16px"><tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">维度</th><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">传统 / AI 塔罗</th><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">通用 AI 心理聊天</th><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">Liminal</th></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 8px;font-size:13px">交互顺序</td><td style="padding:6px 8px;font-size:13px">先问问题 → 牌意硬套</td><td style="padding:6px 8px;font-size:13px">直接倾诉 → 通用建议</td><td style="padding:6px 8px;font-size:13px;font-weight:600">先盲问看图 → 再揭示困惑</td></tr>
-<tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 8px;font-size:13px">AI 推理抓手</td><td style="padding:6px 8px;font-size:13px">牌意关键词拼接</td><td style="padding:6px 8px;font-size:13px">泛化共情 + 普世清单</td><td style="padding:6px 8px;font-size:13px;font-weight:600">用户实时投射模式 × 78 张结构化牌意</td></tr>
+<tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 8px;font-size:13px">AI 推理抓手</td><td style="padding:6px 8px;font-size:13px">牌意关键词拼接</td><td style="padding:6px 8px;font-size:13px">泛化共情 + 普世清单</td><td style="padding:6px 8px;font-size:13px;font-weight:600">用户实时投射模式 × 荣格/韦特双底座</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 8px;font-size:13px">输出价值</td><td style="padding:6px 8px;font-size:13px">预测吉凶 / 短期安慰</td><td style="padding:6px 8px;font-size:13px">泛泛而谈的方法论</td><td style="padding:6px 8px;font-size:13px;font-weight:600">可验证的认知盲点 + 牌面生长出的具体松动动作</td></tr>
 <tr style="border-bottom:1px solid var(--border);background:var(--tag-bg)"><td style="padding:6px 8px;font-size:13px">长期沉淀</td><td style="padding:6px 8px;font-size:13px">阅后即焚</td><td style="padding:6px 8px;font-size:13px">线性聊天记录</td><td style="padding:6px 8px;font-size:13px;font-weight:600">可交互、可改写、双语同步的 3D 引力成长星群</td></tr></table>
 </div>
 
 <div class="d-section" id="lim-arch">
   <h3>3. 核心机制：Question-Blind 双阶段投射架构</h3>
-  <img class="d-img" src="screenshots/liminal-hero-act2.jpg" alt="Liminal 四阶段体验路径与 3D 塔罗旋转交互">
+  <img class="d-img" src="screenshots/liminal-hero-act2.jpg" alt="Liminal 四阶段体验路径与 3D 塔罗旋转交互" style="max-width:660px;width:100%;display:block;margin:14px auto;border-radius:10px">
   <ul>
     <li><b>01 凭直觉盲抽（78 张韦特塔罗 · 正逆位）：</b>刻意隐藏问题输入框，打断“带着执念求标准答案”的旧习惯。</li>
-    <li><b>02 Pass 1 · 无题自由联想（冻结上下文）：</b>用户用文字或语音描述画面里最先注意到的细节与情绪。Pass 1 在<b>完全不接触现实问题</b>的物理隔离下，拆解用户的视觉线索组织方式，并与牌面传统结构并置，呈现“你如何观看”的客观镜照，并持久化冻结 Pass 1 推理结果。</li>
-    <li><b>03 Pass 2 · 双层塔罗整合破局：</b>用户此时才自由讲述现实困局（支持情感/事业/人际/内耗等开放式叙述，无需硬凑是非问句）。Pass 2 承接冻结的 Pass 1 认知模式，严格按「① 困境底层映射 → ② 传统塔罗宏观提示 + 牌面意象生长出的具体破局动作 → ③ 一句放进口袋带走的问题」输出，杜绝敷衍与空话。</li>
-    <li><b>04 3D 引力成长星群（Growth Constellation）：</b>跨次阅读提炼出六大维度（目光落点 / 意义编织 / 情绪流动 / 抉择姿态 / 关系边界 / 内在平衡）的可改写星点；支持用户确认、标记“分情境”或放下，随复现频率向中心引力核聚拢，并支持全星群实时双语自动翻译缓存。</li>
+    <li><b>02 Pass 1 · 无题自由联想（冻结上下文）：</b>用户描述画面里最先注意到的细节与情绪。Pass 1 在<b>完全不接触现实问题</b>的前提下，拆解用户的视觉线索组织方式，并与牌面传统结构并置，呈现“你如何观看”的客观镜照，并冻结 Pass 1 推理结果。</li>
+    <li><b>03 Pass 2 · 双层塔罗整合破局：</b>用户此时才自由讲述现实困局（支持情感/事业/人际/内耗等开放式叙述，无需硬凑是非问句）。Pass 2 承接冻结的 Pass 1 观看模式，严格按「① 困境底层映射 → ② 传统塔罗宏观提示 + 牌面意象生长出的具体破局动作 → ③ 一句放进口袋带走的问题」输出，杜绝敷衍与空话。</li>
+    <li><b>04 3D 引力成长星群（Growth Constellation）：</b>跨次阅读提炼出六大维度（目光落点 / 意义编织 / 情绪流动 / 抉择姿态 / 关系边界 / 内在平衡）的可改写星点；支持用户确认、标记“分情境”或放下，随复现频率向中心引力核聚拢，并支持全星群实时双语自动翻译。</li>
   </ul>
 </div>
 
 <div class="d-section" id="lim-case">
-  <h3>4. 真实解读样本节选（案例 02 · 逆位星牌 × 同辈比较）</h3>
-  <p style="font-size:13px;color:var(--muted)">以下节选自产品实测并收录进首页「精选案例」的真实对话（未做人工改写），展示盲问投射如何精准切入现实情绪卡点：</p>
-  <p><b>盲抽自由联想（未告知困惑）：</b>抽到逆位《星星》，用户注意到倒立裸体人物用两个杯子分流倒水，一方面感受到绿意与创世纪般的“活力与新生”，另一方面提炼出“一部分流入池塘储存、一部分散向大地流走——像是一种有舍有予的平衡”。</p>
-  <p><b>Pass 1 核心洞察（盲问阶段）：</b>系统捕捉到用户同时握住了“生机”与“平衡”两条线索，并结合星牌夜空中最大的星与七颗小星指出：<i>「画面里那颗最大的星和夜空中七颗小星，也提醒更新的中心不只有流动的水，还有需要抬头才能遇见的定点——新生的画面，在你这里首先是一个关于分寸和流向的问题。」</i></p>
-  <p><b>揭示现实困惑：</b><i>「我想知道为什么我总是容易被身边人的成就（比如我的同学）影响情绪？」</i></p>
-  <p><b>Pass 2 双层破局输出：</b></p>
-  <ul>
-    <li><b>模式映射：</b>正如看牌时第一时间划出“储存与散开”的对立，面对同学成就时也迅速在脑中划出了“他们有而我没有”的对立，注意力被外界水流抢占，来不及回到自己的池塘查看已有积蓄。</li>
-    <li><b>传统逆位星牌视角：</b><i>「传统视角提醒你，你正在把价值锚点系在外界的标尺上，却暂时忘了自己头顶同样有独立于他人的星辰与成长节奏。逆位星牌不是说你失去了星星，而是你此刻只盯着别人的光亮。」</i></li>
-    <li><b>牌面专属松动动作：</b>直接借用星牌的双杯分流——拿纸左右分栏，左栏安放“比较带来的落差”，右栏写下“自己池塘里已有的滋养”，再从七颗小星里挑出一颗写下只属于自己节奏的一个小目标，把衡量标准从“距离”拉回“滋养”。</li>
-  </ul>
-  <img class="d-img" src="screenshots/liminal-reading.jpg" alt="Liminal Pass 2 关键视角高亮呈现">
+  <h3>4. 真实解读完整样本（案例 02 · 逆位星牌 × 同辈比较）</h3>
+  <p style="font-size:13px;color:var(--muted)">以下为产品实测并收录进首页「精选案例」的完整原文（未做人工改写），核心洞察句已加粗标出：</p>
+
+  <div style="background:var(--tag-bg);border-radius:8px;padding:14px 18px;margin:12px 0">
+    <p style="font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:600">用户盲抽自由联想（逆位《星星》 · 此时 AI 尚不知道用户的困惑）</p>
+    <p style="margin-bottom:0">「我首先注意到一个倒着的裸体人物，在用两个杯子往下倒水，一注落进池塘，一注落到地上流走。头顶有一颗大的黄色星星和分散的白色星星。背景是绿色的，有树和鸟，水的流动很有活力，裸体人物让我想到创世纪，代表着新生。其次还有一种平衡——一部分水流进池塘相当于储存起来，另一部分散向大地流走，像是一种有舍有予。」</p>
+  </div>
+
+  <div style="border-left:3px solid var(--accent);padding:4px 0 4px 16px;margin:14px 0">
+    <p style="font-size:12px;color:var(--accent);font-weight:600;margin-bottom:6px">Pass 1 完整输出 · 无题观看方式解析</p>
+    <p>你从水流中读出了“活力”，又把裸体人物与创世纪相连，视其为“新生”。这两重印象随着你的目光聚拢，最终在水的分流处凝结成“平衡”和“有舍有予”——一部分水储存起来，另一部分流向四方。你没有把图像拆成孤立符号，而是用同一种生机感将它们连贯成一个活的整体。</p>
+    <p>这种读法把注意力安放在给予与保留的并存上。新生不只是被滋养，也意味着将活力分出去，让一部分流走。你既没有停留在“有活力”的笼统感觉里，也没有把“有舍有予”当作口号，而是用两条水流的去向把它落成画面里看得见的往复。</p>
+    <p style="margin-bottom:0">星牌本身的核心寓意是希望与更新，水流的分岔恰好呼应这种双重性：新生需要储存与分享同时发生，否则活力会停滞。只是<b>画面里那颗最大的星和夜空中七颗小星，也提醒更新的中心不只有流动的水，还有需要抬头才能遇见的定点——新生的画面，在你这里首先是一个关于分寸和流向的问题。</b></p>
+  </div>
+
+  <div style="background:var(--tag-bg);border-radius:8px;padding:14px 18px;margin:12px 0">
+    <p style="font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:600">用户随后揭示真实困惑</p>
+    <p style="margin-bottom:0">「我想知道为什么我总是容易被身边人的成就（比如我的同学）影响情绪？」</p>
+  </div>
+
+  <div style="border-left:3px solid var(--accent);padding:4px 0 4px 16px;margin:14px 0">
+    <p style="font-size:12px;color:var(--accent);font-weight:600;margin-bottom:6px">Pass 2 完整输出 · 观看模式 × 双层塔罗整合破局</p>
+    <p>就像你在看星牌时先把水流读成“储存与散开”的对立，并立刻提炼出“有舍有予”的平衡，在听到同学成就的消息时，你也可能首先在脑中划出“他们有而我没有”的对立，只是这一次还没能把它转化为自己的平衡原则，于是卡在了情绪里。这种卡住不是因为你不懂平衡，而是那个瞬间你的注意力被外界成就抢占，来不及回到自己的“池塘”看看已经积蓄了什么。</p>
+    <p>逆位星牌在这里呈现的宏观方向不是否定希望，而是指出：内在更新的能量暂时被外部参照截断了。<b>传统视角提醒你，你正在把价值锚点系在外界的标尺上，却暂时忘了自己头顶同样有独立于他人的星辰与成长节奏。逆位星牌不是说你失去了星星，而是你此刻只盯着别人的光亮。</b></p>
+    <p>直接把星牌的分岔水流变成你的破局动作：拿出纸笔，左边写“同学成就让我感到的对立”，右边写“我的池塘里已有的滋养”；再从星牌的七颗小星里选出一颗，写下它代表的一个只属于你自己的小目标或小确幸。把情绪的水引流进两个容器——一个储存你已有的滋养，一个释放比较的焦虑——衡量标准就会从“距离”回到“滋养”。</p>
+    <p style="margin-bottom:0;font-size:13px;color:var(--muted)"><b>✦ 随身带走的问题：</b>当你把目光从别人的水流收回来时，你自己的池塘里此刻已经蓄着哪一份不被比较动摇的滋养？</p>
+  </div>
+
+  <img class="d-img" src="screenshots/liminal-reading.jpg" alt="Liminal Pass 2 关键视角高亮呈现" style="max-width:660px;width:100%;display:block;margin:14px auto;border-radius:10px">
 </div>
 
 <div class="d-section" id="lim-eval">
-  <h3>5. AI 质量打磨与评测护城河</h3>
-  <p>为了让纯文本大模型稳定输出有“Aha Moment”而非“神棍感 / 鸡汤感 / 防御性免责腔”的深度解读，我把大量精力投入在 <b>Prompt 工程、知识库结构化与自动化评测闭环</b> 上：</p>
+  <h3>5. 心理学知识库底座与 16 轮 Prompt Lock 迭代</h3>
+  <p>Liminal 的核心壁垒不在于“调用了大模型”，而在于<b>用专业心理学与象征学底座约束模型思考，并通过 16 轮人工 Bad Case 拆解把解读打磨到稳定产出“Aha Moment”</b>：</p>
   <ul>
-    <li><b>知识库底层校验：</b>整理并核验 78 张韦特塔罗（RWS）正逆位结构化牌意与视觉意象锚点，约束模型只基于真实画面与权威牌意延展，避免胡编牌面元素。</li>
-    <li><b>16 轮 Prompt Lock 迭代（锁定版本 <code>16-pass1-dual-thread-and-clean-pass2</code>）：</b>通过多轮人工 Bad Case 拆解，逐一攻克大模型典型失效模式——包括过度文艺晦涩、过度防御免责（“这并非对你生活的断言”）、Pass 1 遗漏用户多线索联想（升级为双线索召回）、Pass 2 偏离用户提问或生搬硬套极性反差（重构为严格的两层塔罗结构）。</li>
-    <li><b>契约校验与自动化回归测试：</b>后端通过结构化 JSON 契约校验、自动重试与中英双语字数预算控制，配套 <b>155 项自动化单元测试与回归校验</b>，并内置心理危机关键词安全拦截与专业求助热线分流机制。</li>
-    <li><b>线上数据与 Bad Case 闭环：</b>每段 Pass 1/Pass 2 下方均内嵌轻量评分与「哪句最准 / 哪句出戏」Bad Case 采集条，直连云端数据库，配合 Umami 无 Cookie 转化漏斗（<code>shuffle_started → card_drawn → pass1_completed → pass2_completed</code>）支撑上线后持续迭代。</li>
+    <li><b>双底座专业知识库审计（荣格分析心理学 × 韦特塔罗）：</b>
+      <br>① <b>荣格心理学与塔罗心理学底座：</b>对 <b>IAAP（国际分析心理学会）</b>、<b>苏黎世荣格学院</b>及 <b>ARAS（象征研究档案库）</b>公开权威文献做逐项概念筛选，将「投射、补偿、扩充法、阴影、情结自主性」等机制转译为非临床、不贴人格标签、可追溯且允许用户证伪的观察框架（同时明确划定非诊疗、非预测边界）；
+      <br>② <b>78 张韦特塔罗结构化知识库：</b>对照 <b>A. E. Waite《塔罗图解之钥》</b>原著核验 78 张牌正逆位牌意，强制将「牌面视觉事实」与「传统象征阐释」分层存储，严禁预设人格标签，避免模型胡编画面元素或强行套话。</li>
+    <li><b>16 轮 Prompt Lock 深度迭代与答案结构拆解：</b>围绕真实试读中反复暴露的大模型失效模式，逐轮锁定优化——
+      <br>· <b>祛除“防御性免责腔”与过度文艺晦涩：</b>删除“这并非对你生活的断言”等出戏免责句，用直击核心的平实语言说清用户的认知姿态；
+      <br>· <b>Pass 1 升级双线索召回：</b>修复早期模型只抓单一片段、漏掉用户前序联想（如同时提到“生机”与“平衡”）的问题；
+      <br>· <b>Pass 2 重构严格两层塔罗结构：</b>纠正模型偏离用户提问或强行制造“极性反差”的误区，拆解为「① 承接 Pass 1 模式剖析困境底层 → ② 传统牌意宏观回应 + 牌面补充意象直接长出的松动做法 → ③ 开放式随身问题（杜绝考试式反问）」；
+      <br>· <b>线上反馈驱动持续迭代：</b>每段 Pass 1/Pass 2 下方均内嵌轻量评分与「哪句最准 / 哪句出戏」Bad Case 收集条，用于持续定位和修补边界案例。</li>
   </ul>
 </div>
 
-<div class="d-section" id="lim-stack">
-  <h3>6. 3D 交互体验与全栈工程闭环</h3>
-  <img class="d-img" src="screenshots/liminal-constellation.jpg" alt="Liminal 3D WebGL 引力成长星群与星点检视抽屉">
-  <ul>
-    <li><b>沉浸式前端与 3D 动效：</b>React + TypeScript + Vite 构建；首页采用 Three.js 实时渲染可 360° 拖拽的 3D 塔罗牌与双幕滚屏叙事；成长星群使用自定义 <b>GPU WebGL 着色器</b>渲染带表面纹理的行星、引力弧线与动态星环，点击星点展开无遮挡磨砂抽屉。</li>
-    <li><b>生产级云端部署与欧盟隐私合规：</b>前端托管于 Vercel，FastAPI 后端容器化部署于 Railway（欧盟阿姆斯特丹节点），云端数据库与无密码 Magic Link 邮箱登录托管于 Supabase（EU 节点 + RLS 行级权限隔离），遵循本地优先原则并支持用户一键 JSON 导出或永久删除全部云端数据。</li>
-    <li><b>独立推广与冷启动素材：</b>使用 Playwright 60fps Retina 实录 + Remotion + Python 合成音效制作了中英双语 60fps 悬念宣传短片（适配小红书 3:4 竖屏与 Reddit / X 16:9 横屏），已完成多平台冷启动发布。</li>
-  </ul>
+<div class="d-section" id="lim-data">
+  <h3>6. 3D 体验与上线首日反馈数据</h3>
+  <img class="d-img" src="screenshots/liminal-constellation.jpg" alt="Liminal 3D WebGL 引力成长星群与星点检视抽屉" style="max-width:660px;width:100%;display:block;margin:14px auto;border-radius:10px">
+  <p>为了匹配深度自省的沉浸氛围并提升产品辨识度，全站采用中英双语 + 3D 交互设计（首页 360° 可旋转 3D 塔罗牌 + 自定义 3D 引力成长星群），并自主制作了适配小红书 3:4 与 Reddit / X 16:9 的 60fps 悬念宣传短片进行冷启动。截至上线首日（零投放自然流量）：</p>
+  <table style="width:100%;border-collapse:collapse;margin:10px 0 16px">
+    <tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">维度</th><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">上线首日实测数据</th><th style="text-align:left;padding:6px 8px;font-weight:600;font-size:13px;color:var(--muted)">产品洞察</th></tr>
+    <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 8px;font-size:13px">内容冷启动（小红书）</td><td style="padding:6px 8px;font-size:13px"><b>1,325 浏览</b> · <b>105 点赞 + 收藏</b>（互动率约 7.9%）</td><td style="padding:6px 8px;font-size:13px;color:var(--muted)">「反算命 · 读你如何看牌」钩子在年轻泛心理人群中具备强共鸣</td></tr>
+    <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 8px;font-size:13px">站内深度沉浸（Umami）</td><td style="padding:6px 8px;font-size:13px">平均停留 <b>6m 40s</b> · 覆盖 <b>8 个国家/地区</b></td><td style="padding:6px 8px;font-size:13px;color:var(--muted)">用户愿意认真书写自由联想并完整阅读两阶段长解读</td></tr>
+    <tr style="border-bottom:1px solid var(--border);background:var(--tag-bg)"><td style="padding:6px 8px;font-size:13px">核心漏斗留存（Umami）</td><td style="padding:6px 8px;font-size:13px">抽牌 → Pass 1 完成率 <b>90%</b>（9/10）· Pass 1 → Pass 2 转化率 <b>77.8%</b>（7/9）</td><td style="padding:6px 8px;font-size:13px;color:var(--muted)">一旦进入盲问自由联想，高比例用户会走完完整双阶段闭环</td></tr>
+  </table>
 </div>`,
 
 riftandroll: `
