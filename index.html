@@ -37,8 +37,9 @@ body{background:transparent}
 .card-body{padding:20px;flex:1;display:flex;flex-direction:column}
 .card-body h3{font-size:16px;font-weight:600;margin-bottom:6px;letter-spacing:-.01em}
 .card-body .desc{font-size:13px;color:var(--muted);margin-bottom:12px;flex:1}
-.card-body .meta{font-size:11px;color:var(--muted);opacity:.7;display:flex;gap:8px;flex-wrap:wrap}
-.card-body .meta span{padding:2px 8px;background:var(--tag-bg);border-radius:4px}
+.card-body .meta{font-size:11px;color:var(--muted);opacity:.85;display:flex;gap:6px;flex-wrap:wrap}
+.card-body .meta span{padding:2px 9px;background:var(--tag-bg);border-radius:4px;white-space:nowrap}
+.card-body .meta span.tag-live{background:rgba(184,135,74,.14);color:#8f642c;font-weight:500}
 
 /* Detail overlay */
 .overlay{display:none;position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
@@ -96,7 +97,7 @@ body{background:transparent}
   <h1>刘婧怡 / Elena</h1>
   <p class="subtitle">北京大学 · AI 产品 · 西班牙语 & 经济学 · 摄影</p>
   <div class="tags-row">
-    <span class="tag">Vibe Coding</span><span class="tag">数字策展</span><span class="tag">AI 原生应用研究</span><span class="tag">SwiftUI / Next.js</span><span class="tag">结构化商业分析</span><span class="tag">西语 B2 / 英语 IELTS 8.0</span>
+    <span class="tag">Vibe Coding</span><span class="tag">数字策展</span><span class="tag">AI 原生应用研究</span><span class="tag">SwiftUI / Next.js</span><span class="tag">结构化商业分析</span><span class="tag">西语 B2 / 英语 IELTS 8.5</span>
   </div>
   <p class="img-note">背景：John Martin, <i>Pandemonium</i> (1841)</p>
 </section>
@@ -113,7 +114,7 @@ body{background:transparent}
   <!-- Liminal -->
   <div class="card" data-cat="ai-tech" onclick="openDetail('liminal')">
     <div class="card-image"><div class="category-badge">AI × Tech</div><img src="screenshots/liminal-cover.jpg" alt="Liminal — 先看见你如何观看"></div>
-    <div class="card-body"><h3>Liminal — 荣格投射式塔罗自我观察应用</h3><p class="desc">反算命范式的 AI 心理自省产品。独创「盲问双阶段」解牌机制，先透过自由联想照见你的观看模式，再结合牌意生成专属破局视角，并沉淀为 3D 引力星群。中英双语，已上线。</p><div class="meta"><span>AI 产品</span><span>React / Three.js</span><span>FastAPI</span><span>Prompt 评测</span><span>Supabase EU</span><span>已上线</span></div></div>
+    <div class="card-body"><h3>Liminal — 荣格投射式塔罗自我观察应用</h3><p class="desc">反算命范式的 AI 心理自省产品。独创「盲问双阶段」解牌机制，先透过自由联想照见你的观看模式，再结合牌意生成专属破局视角，并沉淀为 3D 引力星群。中英双语，已上线。</p><div class="meta"><span class="tag-live">已上线</span><span>AI 原生产品</span><span>Prompt 评测</span></div></div>
   </div>
 
   <!-- RIFT & ROLL -->
@@ -125,7 +126,7 @@ body{background:transparent}
         <div style="color:#e8b44a;font-family:Georgia,serif;font-style:italic;font-size:13px;margin-top:4px;letter-spacing:.04em">Not in This Lifetime?</div>
       </div>
     </div>
-    <div class="card-body"><h3>RIFT &amp; ROLL — 摇滚冤家互动网页游戏</h3><p class="desc">结合综艺热点与经典摇滚史的 2 分钟中英双语互动网页产品。11 支乐队双视角、双盲抉择、Canvas 复古结果卡与无后端 2P 接力裂变。上线 72h 完播率 77.2%。</p><div class="meta"><span>Vibe Coding</span><span>中英双语</span><span>AI 工作流</span><span>Canvas</span><span>Umami 埋点</span></div></div>
+    <div class="card-body"><h3>RIFT &amp; ROLL — 摇滚冤家互动网页游戏</h3><p class="desc">结合综艺热点与经典摇滚史的 2 分钟中英双语互动网页产品。11 支乐队双视角、双盲抉择、Canvas 复古结果卡与无后端 2P 接力裂变。上线 72h 完播率 77.2%。</p><div class="meta"><span class="tag-live">已上线</span><span>互动 Web 产品</span><span>Vibe Coding</span></div></div>
   </div>
 
   <!-- Museo de Vanitas -->
@@ -134,61 +135,61 @@ body{background:transparent}
       <div class="category-badge">AI × Tech</div>
       <div style="text-align:center;color:rgba(212,175,55,.5);font-family:Georgia,serif;font-size:22px;letter-spacing:.3em">MUSEO DE VANITAS</div>
     </div>
-    <div class="card-body"><h3>Museo de Vanitas — 虚空数字艺术馆</h3><p class="desc">数字策展实验。聚焦15-17世纪西班牙死亡观演进，三间虚拟展厅实现画作与文学文本的跨模态交互。</p><div class="meta"><span>HTML/CSS/JS</span><span>Tailwind</span><span>Canvas</span><span>数字策展</span></div></div>
+    <div class="card-body"><h3>Museo de Vanitas — 虚空数字艺术馆</h3><p class="desc">数字策展实验。聚焦15-17世纪西班牙死亡观演进，三间虚拟展厅实现画作与文学文本的跨模态交互。</p><div class="meta"><span class="tag-live">在线观展</span><span>数字策展</span><span>跨模态交互</span></div></div>
   </div>
 
   <!-- DeskNoteBoard -->
   <div class="card" data-cat="ai-tech" onclick="openDetail('deskboard')">
     <div class="card-image"><div class="category-badge">AI × Tech</div><img src="desknoteboard.png" alt="DeskNoteBoard"></div>
-    <div class="card-body"><h3>DeskNoteBoard — 桌面任务管理系统</h3><p class="desc">macOS 原生常驻应用，基于认知模型设计六区架构。V0.1 到 V1.6.0 完整迭代，Vibe Coding 驱动。</p><div class="meta"><span>SwiftUI</span><span>AppKit</span><span>Swift Package</span><span>macOS</span><span>Vibe Coding</span></div></div>
+    <div class="card-body"><h3>DeskNoteBoard — 桌面任务管理系统</h3><p class="desc">macOS 原生常驻应用，基于认知模型设计六区架构。V0.1 到 V1.6.0 完整迭代，Vibe Coding 驱动。</p><div class="meta"><span class="tag-live">已发布</span><span>macOS 应用</span><span>Vibe Coding</span></div></div>
   </div>
 
   <!-- RAE Atelier -->
   <div class="card" data-cat="ai-tech" onclick="openDetail('rae')">
     <div class="card-image"><div class="category-badge">AI × Tech</div><img src="screenshots/rae-atelier.jpg" alt="RAE Atelier"></div>
-    <div class="card-body"><h3>RAE Atelier — 西语语法智能助手</h3><p class="desc">面向 B1-B2 级中文母语学习者的 AI 语法助手。RAG 驱动，RAE 权威知识库增强，覆盖问答/练习/批改/口语/规划五种场景。已上线。</p><div class="meta"><span>Next.js</span><span>React</span><span>Tailwind</span><span>AI Agent</span><span>西语学习</span></div></div>
+    <div class="card-body"><h3>RAE Atelier — 西语语法智能助手</h3><p class="desc">面向 B1-B2 级中文母语学习者的 AI 语法助手。RAG 驱动，RAE 权威知识库增强，覆盖问答/练习/批改/口语/规划五种场景。已上线。</p><div class="meta"><span class="tag-live">已上线</span><span>AI 语言助手</span><span>RAG / Next.js</span></div></div>
   </div>
 
   <!-- GPT-4o Paper -->
   <div class="card" data-cat="research" onclick="openDetail('gpt4o')">
     <div class="card-image"><div class="category-badge">Research</div><img src="covers/gpt4o.jpg" alt="GPT-4o Paper"></div>
-    <div class="card-body"><h3>Mourning the Loss of an LLM</h3><p class="desc">以 #Keep4o 运动为案例，分析通用型聊天机器人如何形成用户感知的关系性主体，以及模型退役引发的身份断裂与集体哀悼。</p><div class="meta"><span>人机交互</span><span>案例研究</span><span>伦理分析</span><span>学术写作</span></div></div>
+    <div class="card-body"><h3>Mourning the Loss of an LLM</h3><p class="desc">以 #Keep4o 运动为案例，分析通用型聊天机器人如何形成用户感知的关系性主体，以及模型退役引发的身份断裂与集体哀悼。</p><div class="meta"><span>人机交互</span><span>案例研究</span><span>英文论文</span></div></div>
   </div>
 
   <!-- AI Companion -->
   <div class="card" data-cat="research" onclick="openDetail('aicompanion')">
     <div class="card-image"><div class="category-badge">Research</div><img src="covers/aicompanion.jpg" alt="AI Companion"></div>
-    <div class="card-body"><h3>AI Companion 赛道：范式转移与商业终局</h3><p class="desc">基于 a16z、Sensor Tower 分析 Consumer AI 从"Help Me"向"See Me"的范式转移，搭建竞品矩阵，提出 AI 陪伴产品"标准画像"。</p><div class="meta"><span>行业研究</span><span>竞品分析</span><span>AI Companion</span><span>商业分析</span></div></div>
+    <div class="card-body"><h3>AI Companion 赛道：范式转移与商业终局</h3><p class="desc">基于 a16z、Sensor Tower 分析 Consumer AI 从"Help Me"向"See Me"的范式转移，搭建竞品矩阵，提出 AI 陪伴产品"标准画像"。</p><div class="meta"><span>AI 陪伴</span><span>竞品与商业</span><span>行业研究</span></div></div>
   </div>
 
   <!-- 挑战杯 -->
   <div class="card" data-cat="research" onclick="openDetail('challenge')">
     <div class="card-image"><div class="category-badge">Research</div><img src="covers/challenge.jpg" alt="比亚迪挑战杯"></div>
-    <div class="card-body"><h3>比亚迪建厂推迟——国际政治经济学透视</h3><p class="desc">整合地缘政治竞争、依附理论与武器化相互依存框架，提出四维跨国投资风险分析模型。项目负责人，4.5万字。</p><div class="meta"><span>国际政治经济学</span><span>案例研究</span><span>4.5万字</span><span>团队领导</span></div></div>
+    <div class="card-body"><h3>比亚迪建厂推迟——国际政治经济学透视</h3><p class="desc">整合地缘政治竞争、依附理论与武器化相互依存框架，提出四维跨国投资风险分析模型。项目负责人，4.5万字。</p><div class="meta"><span>国际政治经济学</span><span>案例研究</span><span>挑战杯一等奖</span></div></div>
   </div>
 
   <!-- 运动品牌 -->
   <div class="card" data-cat="business" onclick="openDetail('sports')">
     <div class="card-image"><div class="category-badge">Business</div><img src="covers/sports.jpg" alt="运动品牌货盘"></div>
-    <div class="card-body"><h3>海外运动品牌货盘分析</h3><p class="desc">深入货盘结构分析，"价值-效能-风险"三维诊断模型，定性与定量交叉验证产品力、供应链及品牌竞争力。</p><div class="meta"><span>货盘分析</span><span>尽职调查</span><span>定量分析</span></div></div>
+    <div class="card-body"><h3>海外运动品牌货盘分析</h3><p class="desc">深入货盘结构分析，"价值-效能-风险"三维诊断模型，定性与定量交叉验证产品力、供应链及品牌竞争力。</p><div class="meta"><span>消费尽调</span><span>货盘诊断</span><span>商业分析</span></div></div>
   </div>
 
   <!-- 白酒 -->
   <div class="card" data-cat="business" onclick="openDetail('baijiu')">
     <div class="card-image"><div class="category-badge">Business</div><img src="covers/baijiu.jpg" alt="白酒行研"></div>
-    <div class="card-body"><h3>高端白酒行业深度研究</h3><p class="desc">五粮液 vs 泸州老窖对比分析：营销效率剪刀差、渠道模式二元对立、价值链利润重构。含消费者认知定性调研。</p><div class="meta"><span>行业研究</span><span>渠道分析</span><span>财务建模</span><span>竞品对比</span></div></div>
+    <div class="card-body"><h3>高端白酒行业深度研究</h3><p class="desc">五粮液 vs 泸州老窖对比分析：营销效率剪刀差、渠道模式二元对立、价值链利润重构。含消费者认知定性调研。</p><div class="meta"><span>消费行业</span><span>渠道与财务</span><span>行业研究</span></div></div>
   </div>
 
   <!-- 厨电 -->
   <div class="card" data-cat="business" onclick="openDetail('kitchen')">
     <div class="card-image"><div class="category-badge">Business</div><img src="covers/kitchen.jpg" alt="厨电GTM"></div>
-    <div class="card-body"><h3>厨电品牌市场渗透策略</h3><p class="desc">"2+1-1"差异化产品策略，传统媒体与新媒体并行激活，电商平台运营、私域小程序及政策红利承接的全域 GTM 规划。</p><div class="meta"><span>GTM 策略</span><span>渠道规划</span><span>私域运营</span></div></div>
+    <div class="card-body"><h3>厨电品牌市场渗透策略</h3><p class="desc">"2+1-1"差异化产品策略，传统媒体与新媒体并行激活，电商平台运营、私域小程序及政策红利承接的全域 GTM 规划。</p><div class="meta"><span>市场进入</span><span>全域 GTM</span><span>商业策略</span></div></div>
   </div>
 
   <!-- 文化机构 -->
   <div class="card" data-cat="research" onclick="openDetail('culture')">
     <div class="card-image"><div class="category-badge">Research</div><img src="covers/culture.jpg" alt="文化机构传播"></div>
-    <div class="card-body"><h3>文化机构全域传播诊断</h3><p class="desc">文化机构新媒体矩阵全面诊断，覆盖微信、小红书、抖音等平台的内容策略与传播效果分析。</p><div class="meta"><span>新媒体矩阵</span><span>传播策略</span><span>内容分析</span></div></div>
+    <div class="card-body"><h3>文化机构全域传播诊断</h3><p class="desc">文化机构新媒体矩阵全面诊断，覆盖微信、小红书、抖音等平台的内容策略与传播效果分析。</p><div class="meta"><span>内容传播</span><span>矩阵诊断</span><span>研究报告</span></div></div>
   </div>
 
 </div>
