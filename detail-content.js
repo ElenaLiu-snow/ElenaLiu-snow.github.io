@@ -311,7 +311,7 @@ rae: `
 <h2>RAE Atelier — 西语语法智能助手</h2>
 <p class="d-sub">面向 B1-B2 级中文母语学习者的 AI 语法助手 · Next.js 全栈 · RAG 驱动</p>
 <div class="d-meta"><span>Next.js</span><span>React</span><span>Tailwind</span><span>RAG</span><span>DeepSeek</span><span>西语学习</span></div>
-<p style="margin:12px 0;padding:10px 16px;background:var(--tag-bg);border-radius:8px;font-size:14px">🌐 <a href="https://frontend-flax-tau-24.vercel.app" target="_blank" style="color:var(--accent);font-weight:600">frontend-flax-tau-24.vercel.app</a></p>
+<p style="margin:12px 0;padding:10px 16px;background:var(--tag-bg);border-radius:8px;font-size:14px">🌐 <a href="https://spanish-grammar-agent.vercel.app" target="_blank" style="color:var(--accent);font-weight:600">spanish-grammar-agent.vercel.app</a></p>
 <img class="d-img" src="screenshots/rae-atelier.jpg" alt="RAE Atelier 界面">
 
 <div class="d-toc"><div class="toc-title">Índice / 目录</div>
