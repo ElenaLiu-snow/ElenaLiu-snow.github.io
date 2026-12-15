@@ -129,10 +129,14 @@ riftandroll: `
     <li><b>Canvas 复古结果卡与无后端 2P 裂变</b>：基于 2³ 指标组合生成 8 种「吵架人格」与 6 种结局，前端 Canvas 直接合成 3:4 可保存 PNG 海报（内置可扫二维码与史实对照）；并将玩家选择 Base64 编码进 URL 参数（<code>?coop=</code>），零后端实现「甩给搭子扮演另一方、双盲揭晓最终结局」的社交裂变闭环。</li>
     <li><b>轻量需求验证</b>：对未上线的 4 支灰色唱片设计「点击催更投票」交互，以极低成本量化用户对下一批乐队的真实需求。</li>
   </ul>
-  <div style="display:flex;gap:14px;flex-wrap:wrap;margin:16px 0">
-    <div style="flex:1;min-width:180px"><img class="d-img" src="screenshots/rift-and-roll-crate.jpg" alt="RIFT & ROLL 唱片箱"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">复古唱片箱（11 支可玩 + 4 支催更投票）</p></div>
-    <div style="flex:1;min-width:180px"><img class="d-img" src="screenshots/rift-and-roll-dialogue.jpg" alt="RIFT & ROLL 像素头像与对话"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">16-bit 像素风头像与三项互斥指标</p></div>
-    <div style="flex:1;min-width:180px"><img class="d-img" src="screenshots/rift-and-roll-card.jpg" alt="RIFT & ROLL 黑胶结果卡"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">Canvas 动态生成的黑胶结果卡与二维码</p></div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 12px">
+    <div><img class="d-img" src="screenshots/rift-and-roll-crate.jpg" alt="RIFT & ROLL 唱片箱"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">复古唱片箱（11 支可玩 + 4 支催更）</p></div>
+    <div><img class="d-img" src="screenshots/rift-and-roll-choices.jpg" alt="RIFT & ROLL 破冰选项"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">A1 破冰对话与三项互斥指标</p></div>
+    <div><img class="d-img" src="screenshots/rift-and-roll-dialogue.jpg" alt="RIFT & ROLL 核心冲突对话"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">16-bit 像素头像与史实对质</p></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:68%;margin:0 auto 16px">
+    <div><img class="d-img" src="screenshots/rift-and-roll-verdict.jpg" alt="RIFT & ROLL 终章双盲抉择"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">终章双盲亮牌与结局判定</p></div>
+    <div><img class="d-img" src="screenshots/rift-and-roll-card.jpg" alt="RIFT & ROLL 黑胶结果卡"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">Canvas 黑胶结果卡与可扫二维码</p></div>
   </div>
 </div>
 
