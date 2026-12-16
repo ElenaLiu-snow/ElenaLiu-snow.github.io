@@ -118,7 +118,7 @@ riftandroll: `
 
 <div class="d-section" id="rr-s1">
   <h3>1. 产品洞察与定位</h3>
-  <p>借友情治愈综艺《后会友期》的讨论热度，切入经典摇滚乐队成员反目与重聚的强戏剧冲突题材，打造一款 <b>2–3 分钟即可完播的复古黑胶风轻互动网页游戏</b>。面向摇滚乐迷与泛娱乐测试用户，目前已上线 <b>11 支经典乐队 × 22 个可扮演视角</b>（Oasis、Guns N' Roses、The Beatles、Blur、The Smiths、Led Zeppelin、Pink Floyd、The Rolling Stones、The Stone Roses、The Doors、The Libertines），并支持中英双语自动识别与一键切换。</p>
+  <p>借友情治愈综艺《后会友期》的讨论热度，切入经典摇滚乐队成员反目与重聚的强戏剧冲突题材，打造一款 <b>2–3 分钟即可完播的复古黑胶风轻互动网页游戏</b>。面向摇滚乐迷与泛娱乐测试用户，目前已上线全部 <b>15 支经典乐队 × 30 个可扮演视角</b>（Oasis、Guns N' Roses、The Beatles、Blur、The Smiths、Led Zeppelin、Pink Floyd、The Rolling Stones、The Stone Roses、The Doors、The Libertines、The Police、Simon &amp; Garfunkel、Fleetwood Mac、Metallica），并支持中英双语自动识别与一键切换。</p>
 </div>
 
 <div class="d-section" id="rr-s2">
@@ -127,10 +127,10 @@ riftandroll: `
     <li><b>三项互斥指标 + 隐藏心防</b>：对话选项牵制「爽度 / 情分 / 清醒」三项数值，同时暗中改变对手的隐藏心防值。最终能否和好不由玩家单方面决定，还原真实人际关系的不可控感（如劝 Robert Plant / Johnny Marr 重组为高难路线）。</li>
     <li><b>四站递进 + 终章双盲抉择</b>：车上表层破冰 → 晚餐上/下直面真实史实冲突 → 专属地标私聊（场景随前序情分动态变化）→ 终章双盲亮牌（再组一次 / 各自安好 / 后会无期），将「体面告别」设为独立好结局。</li>
     <li><b>Canvas 复古结果卡与无后端 2P 裂变</b>：基于 2³ 指标组合生成 8 种「吵架人格」与 6 种结局，前端 Canvas 直接合成 3:4 可保存 PNG 海报（内置可扫二维码与史实对照）；并将玩家选择 Base64 编码进 URL 参数（<code>?coop=</code>），零后端实现「甩给搭子扮演另一方、双盲揭晓最终结局」的社交裂变闭环。</li>
-    <li><b>轻量需求验证</b>：对未上线的 4 支灰色唱片设计「点击催更投票」交互，以极低成本量化用户对下一批乐队的真实需求。</li>
+    <li><b>轻量需求验证与数据驱动迭代</b>：上线初期对未开放的 4 支灰色唱片设计「点击催更投票」交互，以极低成本量化用户真实需求（累计 894 次投票），随后依据投票反馈完成全部 4 支乐队的扩充上线。</li>
   </ul>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 12px">
-    <div><img class="d-img" src="screenshots/rift-and-roll-crate.jpg" alt="RIFT & ROLL 唱片箱"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">复古唱片箱（11 支可玩 + 4 支催更）</p></div>
+    <div><img class="d-img" src="screenshots/rift-and-roll-crate.jpg" alt="RIFT & ROLL 唱片箱"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">复古唱片箱（首期 11 支 + 4 支催更，现已全部 15 支上线）</p></div>
     <div><img class="d-img" src="screenshots/rift-and-roll-choices.jpg" alt="RIFT & ROLL 破冰选项"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">A1 破冰对话与三项互斥指标</p></div>
     <div><img class="d-img" src="screenshots/rift-and-roll-dialogue.jpg" alt="RIFT & ROLL 核心冲突对话"><p style="font-size:12px;color:var(--muted);text-align:center;margin-top:4px">16-bit 像素头像与史实对质</p></div>
   </div>
@@ -143,7 +143,7 @@ riftandroll: `
 <div class="d-section" id="rr-s3">
   <h3>3. AI 协同生产与体验打磨</h3>
   <ul>
-    <li><b>多 Agent 并行生产与数值验证</b>：内容与代码完全解耦，采用多 Agent 并行完成 11 支乐队 22 条视角的中英双语本地化与 16-bit 像素头像生成；编写 Node.js 全路径枚举脚本（单视角 625 条路径），确保全部 8 种人格与 3 种对手决策均可达且难度梯度符合史实。</li>
+    <li><b>多 Agent 并行生产与数值验证</b>：内容与代码完全解耦，采用多 Agent 并行完成 15 支乐队 30 条视角的中英双语本地化与 16-bit 像素头像生成；编写 Node.js 全路径枚举脚本（单视角 625 条路径），确保全部 8 种人格与 3 种对手决策均可达且难度梯度符合史实。</li>
     <li><b>去 AI 腔与合规清洗</b>：多轮真实试玩后，建立禁用套话黑名单（清除高频极端词、模板化微表情与破折号），按角色声线差异化重写对白，并对跨平台传播中的敏感史实做中性脱敏处理。</li>
   </ul>
 </div>
